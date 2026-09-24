@@ -208,20 +208,6 @@ const PresentationWrapper = ({ children }: { children: React.ReactNode }) => {
       ),
     },
     {
-      title: "Sistem",
-      subtitle: "Verimli Çözüm",
-      content: (
-        <div className="space-y-6">
-          <div className="p-8 rounded-[2.5rem] bg-[#39FF14]/5 border border-[#39FF14]/20 backdrop-blur-md flex flex-col items-center text-center">
-            <ShieldCheck className="w-16 h-16 text-[#39FF14] mb-6" />
-            <p className="text-white text-xl font-bold leading-relaxed">
-              "Sistem böylece karbon emisyonuna sebep olan etkenleri etkili şekilde tespit ederek buna karşı en verimli çözüm yöntemlerini sunar."
-            </p>
-          </div>
-        </div>
-      ),
-    },
-    {
       title: "Pazar",
       subtitle: "Rakip Karşılaştırması",
       content: (
@@ -335,29 +321,6 @@ const PresentationWrapper = ({ children }: { children: React.ReactNode }) => {
             ))}
           </div>
           <p className="text-[10px] text-white/40 text-center uppercase tracking-widest font-bold">Resmi Kurum & Uluslararası Fon Destekleri</p>
-        </div>
-      ),
-    },
-    {
-      title: "Teknoloji",
-      subtitle: "Modern Stack",
-      content: (
-        <div className="space-y-6">
-          <div className="grid grid-cols-2 gap-4">
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 text-center">
-              <span className="text-white/40 text-[10px] block mb-2 uppercase">Frontend</span>
-              <span className="text-lg font-bold text-white">Next.js / React</span>
-            </div>
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 text-center">
-              <span className="text-white/40 text-[10px] block mb-2 uppercase">Backend</span>
-              <span className="text-lg font-bold text-white">TypeScript</span>
-            </div>
-            <div className="p-5 rounded-2xl bg-white/5 border border-white/10 text-center col-span-2">
-              <span className="text-white/40 text-[10px] block mb-2 uppercase">AI Model</span>
-              <span className="text-lg font-bold text-[#39FF14]">Google Gemini LLM</span>
-            </div>
-          </div>
-          <p className="text-center text-[10px] text-white/40 uppercase tracking-widest">Yüksek Performanslı B2B SaaS Mimarisi</p>
         </div>
       ),
     },
